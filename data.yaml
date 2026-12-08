@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['completed_girder', 'mold_setup', 'reinforcement_cage', 'wet_pour']
+
+roboflow:
+  workspace: jaidevs-workspace-aodpu
+  project: girder-casting
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jaidevs-workspace-aodpu/girder-casting/dataset/dataset

@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Training datasets
+/train/
+/test/
+/valid/
+
+# Training results
+/runs/
+/output/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
